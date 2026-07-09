@@ -16,6 +16,14 @@ The analysis includes:
 
 ---
 
+## Project Report
+
+A detailed report including methodology, model comparison, and conclusions is available here:
+
+[View Full Report](upi_time_series_report.pdf)
+
+---
+
 ## Dataset
 
 The dataset consists of monthly UPI transaction values obtained from NPCI (National Payments Corporation of India).
@@ -46,19 +54,18 @@ The following time series models were implemented:
 
 ## Key Findings
 
-- The time series exhibits a clear and persistent upward trend, reflecting the rapid adoption of digital payments in India.
+- The time series exhibits a strong upward trend, reflecting rapid adoption of digital payments in India.
   
-- Simple Exponential Smoothing (SES) produced nearly constant forecasts, highlighting its limitation in handling trending data. This demonstrated the importance of aligning model assumptions with data structure.
+- Simple Exponential Smoothing (SES) produced nearly constant forecasts, showing its limitation for trending data.
   
-- Holt’s Linear Trend Model significantly improved forecast accuracy by incorporating a trend component, making it more suitable for the dataset.
+- Holt’s Linear Trend Model improved forecast accuracy by incorporating trend.
   
-- The ARIMA model provided a more flexible framework by combining differencing and autoregressive structures, resulting in smoother and more adaptive forecasts.
-
+- The ARIMA model provided more adaptive and stable forecasts.
 ---
 
 ## Insight
 
-A key takeaway from this analysis is that **model selection should be driven by the nature of the data rather than convenience**. Models that ignore fundamental characteristics such as trend can produce misleading results, even if they are mathematically sound.
+A key takeaway from this analysis is that **model selection should be driven by the nature of the data rather than convenience**. Ignoring key characteristics like trend can lead to misleading forecasts.
 
 ---
 
