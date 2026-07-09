@@ -20,7 +20,7 @@ The analysis includes:
 
 A detailed report including methodology, model comparison, and conclusions is available here:
 
-[View Full Report](upi_time_series_report.pdf)
+[View Full Report]((https://github.com/Tulika-65/upi-time-series-analysis/raw/main/upi_time_series_report.pdf))
 
 ---
 
