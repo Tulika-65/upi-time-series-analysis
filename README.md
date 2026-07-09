@@ -77,7 +77,7 @@ Run the following commands:
 
 ```bash
 pip install pandas matplotlib statsmodels
-python main.py
+python analysis.py
 ```
 ---
 
