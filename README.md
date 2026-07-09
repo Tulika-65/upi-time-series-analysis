@@ -64,17 +64,26 @@ A key takeaway from this analysis is that **model selection should be driven by 
 
 ## Tools & Libraries
 
-- Python
-- Pandas
-- Matplotlib
-- Statsmodels
+- Python  
+- Pandas  
+- Matplotlib  
+- Statsmodels  
 
+---
+
+## How to Run
+
+Run the following commands:
+
+```bash
+pip install pandas matplotlib statsmodels
+python main.py
+```
 ---
 
 ## Future Scope
 
 - Incorporating ACF and PACF for systematic ARIMA parameter selection  
-- Evaluating model performance using error metrics (RMSE, MAE)  
 - Extending analysis using seasonal models (SARIMA)
 
 ---
